@@ -23,7 +23,7 @@ Construyo aplicaciones completas (móvil, web y escritorio) y analizo datos con 
 
 ### Ahora
 
-- Busco mi primera posición junior o pasantía en desarrollo o en datos/BI (Buenos Aires o remoto).
+- Busco mi primera posición junior o pasantía en desarrollo o en datos/BI: presencial, híbrida o remota en Buenos Aires, y remota para empresas de otras ciudades o del exterior.
 - Inglés C1 · Italiano C1.
 
 ### Contacto
